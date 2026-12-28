@@ -12,7 +12,13 @@
 
 Out-of-the-box Windows desktop voice-to-text workstation with **zero Python setup**. While you speak, KuaiTing silently chunks and transcribes audio in parallel with no distracting live text jitter, then pastes clean text at your cursor in ~1 second. Press **`Tab`** while recording to translate directly into English, Japanese, Korean, or any custom language.
 
-[Download Installer](#-download--install) · [Key Highlights](#-key-highlights) · [Screenshots](#-screenshots) · [User Guide (ZH)](./docs/操作说明.md)
+[Download Installer](#-download--install) · [Key Highlights](#-key-highlights) · [Screenshots](#-screenshots) · [Discussions](https://github.com/MrHuang003/kuaiting-app/discussions)
+
+<br/>
+
+![KuaiTing Cover](./docs/images/social-preview.png)
+
+> 🎬 **[Watch / Download 1080p Demo Video (kuaiting-demo-1080p.mp4)](https://github.com/MrHuang003/kuaiting-app/releases/download/v1.0.0/kuaiting-demo-1080p.mp4)**
 
 </div>
 
@@ -22,7 +28,7 @@ Out-of-the-box Windows desktop voice-to-text workstation with **zero Python setu
 
 | Channel | File | Direct Link |
 | --- | --- | --- |
-| **🌐 GitHub Releases** | `快听-Setup-v1.0.0.exe` | [Download Latest Release](https://github.com/MrHuang003/kuaiting-app/releases/latest) |
+| **🌐 GitHub Releases** | `快听-Setup-v1.0.0.exe` + Demo Video | [Download Latest Release](https://github.com/MrHuang003/kuaiting-app/releases/latest) |
 | **⚡ Official Download Page** | Quark / Baidu mirrors + support | [Open Download Page](http://124.222.216.201/download?product=kuaiting&src=gh) |
 | **🚀 Quark Pan (China Fast)** | `快听-Setup-v1.0.0.exe` | [Quark Pan](https://pan.quark.cn/s/60e467ed6b27) |
 | **☁️ Baidu Pan (Code: `ai26`)** | `快听-Setup-v1.0.0.exe` | [Baidu Pan](https://pan.baidu.com/s/1PdPQPvcdTADQ-MppuH7Njw?pwd=ai26) |
@@ -38,12 +44,19 @@ Out-of-the-box Windows desktop voice-to-text workstation with **zero Python setu
 - **Local Offline Multi-Engine Matrix**: Built-in support for Qwen3-ASR (1.7B Q8 / Q4 / 0.6B), SenseVoice Small, Whisper Large-v3-Turbo, plus OpenAI-compatible cloud APIs.
 - **Press `Tab` to Translate Live**: Switch target languages mid-recording using local Agent CLIs or any LLM API, with custom language support.
 - **Hotwords + Phonetic Correction**: Prevent technical/bilingual misrecognitions with hot-reloaded hotword lists and instant right-click correction from history.
-- **Apple-Inspired Liquid Glass UI**: 6 floating HUD shapes × 6 eye-friendly themes, pre-warmed resident window for instant open.
+- **Apple-Inspired Liquid Glass UI**: 6 floating HUD shapes × 6 eye-friendly themes, pre-warmed resident window for 0.1s instant open.
 
 ---
 
 ## 🖼️ Screenshots
 
-![Voice Engines](./docs/images/01-voice-engines.png)
-![LLM & Translation](./docs/images/02-llm-translate.png)
-![Appearance & HUD](./docs/images/03-appearance.png)
+<table>
+  <tr>
+    <td width="50%"><img src="./docs/images/01-voice-engines.png" alt="Voice Engines" /><p align="center"><b>Local Multi-Engine Matrix</b></p></td>
+    <td width="50%"><img src="./docs/images/02-llm-translate.png" alt="LLM & Translation" /><p align="center"><b>Live Tab Translation & Local CLIs</b></p></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./docs/images/04-hotkeys-prefs.png" alt="Hotkeys & Preferences" /><p align="center"><b>Custom Hotkeys & Quick Correction</b></p></td>
+    <td width="50%"><img src="./docs/images/03-appearance.png" alt="Appearance & HUD" /><p align="center"><b>6 HUD Shapes × 6 Themes</b></p></td>
+  </tr>
+</table>

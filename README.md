@@ -15,7 +15,13 @@
 
 开箱即用的 Windows 桌面级 **离线秒出语音输入工作台** —— 双击安装即跑，零 Python 环境、零命令行配置；录音全程屏幕零口播露字干扰，后台按换气停顿自动分段并发转写，无论说 10 秒还是 30 分钟，松手约 1 秒一次性精准粘贴到任意光标处；支持 **按 `Tab` 实时切外语直出翻译**、**专业热词＋近音纠偏库** 与 **苹果液态毛玻璃护眼界面**。
 
-[一键下载安装包](#-一键下载与安装) · [核心亮点](#-为什么重度写作者和开发者都选快听) · [对比传统语音输入](#-为什么用它而不是系统自带或云端语音输入法) · [界面实拍](#-界面实拍) · [详细操作说明](./docs/操作说明.md) · [更新日志](./CHANGELOG.md)
+[一键下载安装包](#-一键下载与安装) · [核心亮点](#-为什么重度写作者和开发者都选快听) · [对比传统语音输入](#-为什么用它而不是系统自带或云端语音输入法) · [界面实拍](#-界面实拍) · [详细操作说明](./docs/操作说明.md) · [社区讨论](https://github.com/MrHuang003/kuaiting-app/discussions)
+
+<br/>
+
+![快听 KuaiTing 封面](./docs/images/social-preview.png)
+
+> 🎬 **[点击查看 / 下载 1080p 高清产品演示视频（kuaiting-demo-1080p.mp4）](https://github.com/MrHuang003/kuaiting-app/releases/download/v1.0.0/kuaiting-demo-1080p.mp4)**
 
 </div>
 
@@ -30,11 +36,11 @@
 | **⚡ 官方高速下载页（推荐）** | 汇总夸克 / 百度高速入口与客服支持 | [👉 打开快听官方下载页](http://124.222.216.201/download?product=kuaiting&src=gh) | 一页直达国内最新双网盘与更新公告 |
 | **🚀 夸克网盘（国内首选 · 免提取码）** | `快听-Setup-v1.0.0.exe` | [👉 夸克网盘极速下载](https://pan.quark.cn/s/60e467ed6b27) | 国内直连极速，**建议先转存防丢** |
 | **☁️ 百度网盘（国内备用 · 码 `ai26`）** | `快听-Setup-v1.0.0.exe` | [👉 百度网盘下载（自动带提取码）](https://pan.baidu.com/s/1PdPQPvcdTADQ-MppuH7Njw?pwd=ai26) | 习惯百度网盘的用户，提取码 `ai26` |
-| **🌐 GitHub Releases（直链）** | `快听-Setup-v1.0.0.exe` | [👉 前往 Releases 最新发行页](https://github.com/MrHuang003/kuaiting-app/releases/latest) | 网络直连 GitHub 顺畅或海外用户 |
+| **🌐 GitHub Releases（直链）** | `快听-Setup-v1.0.0.exe` + 演示视频 | [👉 前往 Releases 最新发行页](https://github.com/MrHuang003/kuaiting-app/releases/latest) | 网络直连 GitHub 顺畅或海外用户 |
 
 > **系统要求与安装提示**：
 > - **Windows 10 / 11（64 位）**：双击 `快听-Setup-v1.0.0.exe` 按引导完成安装；如弹出 Windows SmartScreen 未知发布者提示，点击「更多信息 → 仍要运行」即可。
-> - **首次运行**：软件默认静默驻留右下角系统托盘，左键单击托盘图标 0.1 秒弹出主界面；按住或短按 **`右 Alt`** 即可开始说话。
+> - **首次运行**：软件默认静默驻留右下角系统托盘，左键单击托盘图标 0.1 秒秒开主界面；按住或短按 **`右 Alt`** 即可开始说话。
 > - 完整安装、本地模型一键下载、快捷键录制与常见问题请看 👉 **[《快听完整操作说明》](./docs/操作说明.md)**。
 
 ---
@@ -63,21 +69,35 @@
 
 ---
 
-## 🖼️ 界面实拍
+## 🖼️ 界面实拍（2×2 画廊）
 
-### 1. 语音引擎与 API（6 大本地离线引擎矩阵＋云端双轨）
-![语音引擎与 API](./docs/images/01-voice-engines.png)
-
-### 2. 大模型与翻译（本机 CLI 一键装＋任意自定义语种＋按 Tab 实时翻译）
-![大模型与翻译](./docs/images/02-llm-translate.png)
-
-### 3. 外观与形态（6 种灵动岛悬浮形态 × 6 套苹果护眼主题）
-![外观与形态](./docs/images/03-appearance.png)
+<table>
+  <tr>
+    <td width="50%">
+      <img src="./docs/images/01-voice-engines.png" alt="语音引擎与 API" />
+      <p align="center"><b>1. 6 大本地离线引擎矩阵＋云端双轨</b><br/>千问 3 / SenseVoice / Whisper 魔搭镜像一键下载</p>
+    </td>
+    <td width="50%">
+      <img src="./docs/images/02-llm-translate.png" alt="大模型与翻译" />
+      <p align="center"><b>2. 大模型与实时翻译（按 Tab 切语种）</b><br/>支持本机智能体 CLI 一键装＋任意自定义语种</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="./docs/images/04-hotkeys-prefs.png" alt="快捷键与偏好" />
+      <p align="center"><b>3. 自由录制快捷键＋全局划词速加纠偏</b><br/>支持键盘组合键与鼠标侧键，越用越懂你的专有词</p>
+    </td>
+    <td width="50%">
+      <img src="./docs/images/03-appearance.png" alt="外观与形态" />
+      <p align="center"><b>4. 6 种灵动岛形态 × 6 套苹果护眼主题</b><br/>液态毛玻璃无缝顶栏，后台预热 0.1 秒秒开</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📄 文档与交流
+## 💬 社区交流与文档
 
 - 📖 完整使用指南与常见问题：[《快听完整操作说明》](./docs/操作说明.md)
 - 📋 版本迭代记录：[CHANGELOG.md](./CHANGELOG.md)
-- 💬 使用反馈、建议或问题提交：欢迎在 [Issues](https://github.com/MrHuang003/kuaiting-app/issues) 留言，或通过官方下载页扫码联系作者。
+- 💡 新功能投票、使用交流与反馈：欢迎前往 **[GitHub Discussions 社区](https://github.com/MrHuang003/kuaiting-app/discussions)** 或提交 [Issues](https://github.com/MrHuang003/kuaiting-app/issues)，也可通过 [快听官方下载页](http://124.222.216.201/download?product=kuaiting&src=gh) 扫码联系作者。
